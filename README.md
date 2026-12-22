@@ -9,6 +9,10 @@
   <a href="https://github.com/hlaingmyoaungdeveloper?tab=overview">GitHub profile</a>
 </p>
 
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=hlaingmyoaungdeveloper&amp;label=Profile%20views&amp;color=0e75b6&amp;style=for-the-badge" />
+</p>
+
 ---
 
 ## About me
@@ -51,6 +55,13 @@ I'm a developer who enjoys building practical software and exploring different t
 <p align="center">
   <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=hlaingmyoaungdeveloper&amp;theme=github-dark-blue" />
 </p>
+
+## Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hlaingmyoaungdeveloper/hlaingmyoaungdeveloper/output/github-snake-dark.svg" />
+  <img alt="Animated snake traversing my GitHub contribution graph" src="https://raw.githubusercontent.com/hlaingmyoaungdeveloper/hlaingmyoaungdeveloper/output/github-snake.svg" />
+</picture>
 
 ## Let's connect
 

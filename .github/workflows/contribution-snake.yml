@@ -1,0 +1,82 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: '25 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contribution-snake.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate light and dark snake animations
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Upload generated animations
+        uses: actions/upload-artifact@v4
+        with:
+          name: contribution-snake
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Download generated animations
+        uses: actions/download-artifact@v4
+        with:
+          name: contribution-snake
+          path: ${{ runner.temp }}/contribution-snake
+
+      - name: Publish animations to the output branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin output; then
+            git fetch origin refs/heads/output:refs/remotes/origin/output
+            git switch --create output --track origin/output
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then
+              exit "$status"
+            fi
+            git switch --orphan output
+          fi
+
+          cp "$RUNNER_TEMP/contribution-snake/github-snake.svg" .
+          cp "$RUNNER_TEMP/contribution-snake/github-snake-dark.svg" .
+          git add -- github-snake.svg github-snake-dark.svg
+
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update contribution snake animation'
+            git push origin output
+          fi
