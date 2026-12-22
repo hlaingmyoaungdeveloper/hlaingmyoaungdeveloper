@@ -44,12 +44,6 @@
   <img width="60%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hlaingmyoaungdeveloper&amp;theme=github-dark&amp;area=true" />
 </p>
 
-## GitHub trophies 🏆
-
-<p align="center">
-  <img alt="GitHub profile trophies" src="https://github-profile-trophy-unserori.vercel.app/?username=hlaingmyoaungdeveloper&amp;theme=darkhub&amp;column=6&amp;margin-w=8&amp;margin-h=8" />
-</p>
-
 ## Featured projects 🚀
 
 | Project | Description | Language |
