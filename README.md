@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Hlaing Myo Aung — Software Developer — Web Applications and Backend Development" width="100%" />
+  <img src="assets/profile-banner.jpg" alt="Hlaing Myo Aung — Software Developer — Web Applications and Backend Development" width="100%" />
 </p>
 
 ## Connect with me 🌐
@@ -35,13 +35,13 @@
 ## GitHub stats 📊
 
 <p align="center">
-  <img width="49%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=hlaingmyoaungdeveloper&amp;theme=github-dark-blue" />
-  <img width="49%" alt="GitHub profile statistics" src="https://github-readme-stats.vercel.app/api?username=hlaingmyoaungdeveloper&amp;show_icons=true&amp;theme=github_dark" />
+  <img width="50%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=hlaingmyoaungdeveloper&amp;theme=github-dark-blue" />
+  <img width="48%" alt="GitHub profile statistics" src="https://github-readme-stats.vercel.app/api?username=hlaingmyoaungdeveloper&amp;show_icons=true&amp;theme=github_dark" />
 </p>
 
 <p align="center">
-  <img width="35%" alt="Top programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hlaingmyoaungdeveloper&amp;layout=compact&amp;theme=github_dark" />
-  <img width="63%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hlaingmyoaungdeveloper&amp;theme=github-dark&amp;area=true" />
+  <img width="38%" alt="Top programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hlaingmyoaungdeveloper&amp;layout=compact&amp;theme=github_dark" />
+  <img width="60%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hlaingmyoaungdeveloper&amp;theme=github-dark&amp;area=true" />
 </p>
 
 ## GitHub trophies 🏆
