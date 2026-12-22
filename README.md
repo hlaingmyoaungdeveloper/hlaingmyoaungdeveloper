@@ -41,6 +41,17 @@ I'm a developer who enjoys building practical software and exploring different t
 | [HMA .NET Training](https://github.com/hlaingmyoaungdeveloper/HMADotNetTraining) | Hands-on .NET development practice | TypeScript |
 | [Myanmar Astrology](https://github.com/hlaingmyoaungdeveloper/Myanmar-Astrology) | Myanmar astrology application | JavaScript |
 
+## GitHub stats
+
+<p align="center">
+  <img height="165" alt="GitHub profile statistics" src="https://github-readme-stats.vercel.app/api?username=hlaingmyoaungdeveloper&amp;show_icons=true&amp;theme=github_dark" />
+  <img height="165" alt="Top programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hlaingmyoaungdeveloper&amp;layout=compact&amp;theme=github_dark" />
+</p>
+
+<p align="center">
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=hlaingmyoaungdeveloper&amp;theme=github-dark-blue" />
+</p>
+
 ## Let's connect
 
 I'm always interested in learning new things, improving my skills, and collaborating on software projects.
