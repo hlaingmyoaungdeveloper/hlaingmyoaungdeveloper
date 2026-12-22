@@ -1,0 +1,52 @@
+<h1 align="center">Hi, I'm Hlaing Myo Aung 👋</h1>
+
+<p align="center">
+  <strong>Software Developer · Web Applications · Backend Development</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hlaingmyoaungdeveloper?tab=repositories">Explore my projects</a> ·
+  <a href="https://github.com/hlaingmyoaungdeveloper?tab=overview">GitHub profile</a>
+</p>
+
+---
+
+## About me
+
+I'm a developer who enjoys building practical software and exploring different technologies through hands-on projects. My work includes web applications, management systems, and backend development with Java and .NET.
+
+- Building applications with JavaScript, TypeScript, and Java
+- Exploring C#, .NET, and REST API development
+- Learning through real-world projects and open-source collaboration
+
+## Technologies
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## Featured projects
+
+| Project | Description | Language |
+| --- | --- | --- |
+| [Movie Ticket Booking System](https://github.com/hlaingmyoaungdeveloper/Movie-Ticket-Booking-System) | Movie ticket booking application | Java |
+| [HeriTrip](https://github.com/hlaingmyoaungdeveloper/HeriTrip) | Collaborative TypeScript project | TypeScript |
+| [Parking Management System](https://github.com/hlaingmyoaungdeveloper/parking-management-system) | Parking management application | JavaScript |
+| [Online Class Management System](https://github.com/hlaingmyoaungdeveloper/OnlineClassManagementSystem) | Online class management project | HTML |
+| [HMA .NET Training](https://github.com/hlaingmyoaungdeveloper/HMADotNetTraining) | Hands-on .NET development practice | TypeScript |
+| [Myanmar Astrology](https://github.com/hlaingmyoaungdeveloper/Myanmar-Astrology) | Myanmar astrology application | JavaScript |
+
+## Let's connect
+
+I'm always interested in learning new things, improving my skills, and collaborating on software projects.
+
+[![Follow on GitHub](https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hlaingmyoaungdeveloper)
+
+---
+
+<p align="center">Thanks for visiting my profile!</p>
